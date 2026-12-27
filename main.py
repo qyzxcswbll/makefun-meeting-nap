@@ -1,6 +1,6 @@
 # The excuse reframes dozing off as a device feature: "power-saving mode."
 # The second half pretends full attention was kept despite closed eyes.
-# The punchline is selfish relief: someone else volunteered for the task.
+# The punchline is selfish relief: someone else volunteered, so the nap cost nothing.
 import os
 
 LINE = "Sorry, I was just in power-saving mode — but don't worry, I still heard someone else volunteer."
